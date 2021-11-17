@@ -1,4 +1,4 @@
-**Purpose**
+# Purpose
 
 This guide will help you install the Kap application on your Mac.
 
