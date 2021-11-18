@@ -57,12 +57,12 @@ This option allows you to capture your entire screen.
 
 You will find miscellaneous items under this option, as listed below:
 
-1. About Kap: this displays the app version you currently have installed on your Mac.
-2. Preferences: this allows you to modify the application’s general settings as well as enable and disable plugins. To read more about this topic, check out the preferences and plugins guide. The keyboard shortcut for quick access is ⌘ ,.
-3. Plugins: this allows you to enable and disable configurable plugins. For more information regarding plugins, refer to the preferences and plugins guide. The keyboard shortcut for quick access is ⌘ ,.
-4. Open Video: this allows you to open a video file. The keyboard shortcut for quick access is ⌘ O.
-5. Export History: this lists the history of the exported recordings within the current session.
-6. Send Feedback: this allows the user to open an issue within GitHub. Before submitting a new issue report, a review of previously reported cases should be complete to prevent duplicate entries. If you are curious, you can review the developer’s issues list.
-7. Quit Kap: you can choose this option to close the application. The keyboard shortcut for quick access is ⌘ Q.
+1. **About Kap**: this displays the app version you currently have installed on your Mac.
+2. **Preferences**: this allows you to modify the application’s general settings as well as enable and disable plugins. To read more about this topic, check out the preferences and plugins guide. The keyboard shortcut for quick access is ⌘ ,.
+3. **Plugins**: this allows you to enable and disable configurable plugins. For more information regarding plugins, refer to the preferences and plugins guide. The keyboard shortcut for quick access is ⌘ ,.
+4. **Open Video**: this allows you to open a video file. The keyboard shortcut for quick access is ⌘ O.
+5. **Export History**: this lists the history of the exported recordings within the current session.
+6. **Send Feedback**: this allows the user to open an issue within GitHub. Before submitting a new issue report, a review of previously reported cases should be complete to prevent duplicate entries. If you are curious, you can review the developer’s issues list.
+7. **Quit Kap**: you can choose this option to close the application. The keyboard shortcut for quick access is ⌘ Q.
 
-[Back to Top](https://github.com/genesis-writing/Kap/wiki/_new#purpose)
+[Back to Top](https://github.com/genesis-writing/Kap/wiki/Toolbar#purpose)
