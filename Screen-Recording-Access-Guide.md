@@ -41,4 +41,4 @@ You will then see a prompt informing you that you can close Kap now and re-launc
 | :heavy_exclamation_mark: If you would like to record audio (e.g. you intend to narrate video) you will need to grant Kap access to your microphone. |
 |-----------------------------------------|
 
-[Back to Top](https://github.com/genesis-writing/Kap/wiki/_new#purpose)
+[Back to Top](https://github.com/genesis-writing/Kap/wiki/Screen-Recording-Access-Guide/_edit#purpose)
