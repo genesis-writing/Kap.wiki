@@ -69,4 +69,4 @@ Whenever a plugin is enabled, it will become listed within this section. You can
 
 <img src="https://github.com/genesis-writing/Kap/blob/04b428d4ed7e931792347708624153c0fb7be1e9/wiki_images/4-installed_kap_plugins.png" alt="Kap webpage home screen" width="300"/>
 
-Back to Top
+[Back to Top](https://github.com/genesis-writing/Kap/wiki/Preferences-and-Plugins/_edit#purpose)
