@@ -1,4 +1,6 @@
-### [Home](https://github.com/genesis-writing/Kap/wiki)
+## Page Tree
+
+* [Home](https://github.com/genesis-writing/Kap/wiki)
 
 ### **Quick Start Guide**
 * [QSG](https://github.com/genesis-writing/Kap/wiki/Quick-Start-Guide)
