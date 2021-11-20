@@ -13,7 +13,7 @@ Open the Kap application. This action will cause the screen to darken and will d
 
 ## Step 2
 
-The recording area needs to be defined. You can complete this in one of three ways, as listed below. If you would like to know more about the three methods, check out the toolbar guide.
+The recording area needs to be defined. You can complete this in one of three ways, as listed below. If you would like to know more about the three methods, check out the [toolbar guide](https://github.com/genesis-writing/Kap/wiki/Toolbar).
 
 1. Cropped capture
 2. Application window capture
