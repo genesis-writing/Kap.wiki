@@ -8,7 +8,7 @@ This guide will help you install the Kap application on your Mac.
 
 ## Step 1
 
-Visit the Kap homepage, click on the GET KAP button.
+Visit the [Kap homepage](https://getkap.co/), click on the GET KAP button.
 
 <img src="https://github.com/genesis-writing/Kap/blob/main/wiki_images/step1-downloadKap.jpeg" alt="Kap webpage home screen" width="700"/>
 
