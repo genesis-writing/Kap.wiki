@@ -38,3 +38,5 @@ Click on the stop recording icon in the menu bar to end the session.
 Once the recording has ended, an editor window will display. If you’d like a deeper understanding of the editor’s options, refer to the editor guide.
 
 <img src="https://github.com/genesis-writing/Kap/blob/main/wiki_images/5-step5_editor.jpg" alt="Kap editor window, post-recording" width="700"/>
+
+[Back to Top](https://github.com/genesis-writing/Kap/wiki/How-to-Complete-a-Recording#purpose)
