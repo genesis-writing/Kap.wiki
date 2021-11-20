@@ -9,6 +9,10 @@ This documentation is meant to help users familiarize themselves with Kap, an op
 
 # Website
 
-Please refer to the the Kap homepage to 
+Please refer to the the [Kap homepage](https://getkap.co/) to download the latest release (macOS 10.12 or later required).
 
+Alternatively, install with [Homebrew-Cask](https://caskroom.github.io):
 
+```
+$ brew install --cask kap
+```
