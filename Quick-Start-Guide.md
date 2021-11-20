@@ -1,21 +1,21 @@
 # Purpose
 
-This guide will help you quickly get up and running with the Kap app! For a deeper dive, refer to the comprehensive user guide.
+This guide will help you quickly get up and running with the Kap app! For a deeper dive, refer to the [comprehensive user guide](https://github.com/genesis-writing/Kap/wiki/_Sidebar/quick-start-guide).
 
 ***
 
 # Table of Contents
 
-* Requirements
-* How to Complete a Recording in Six Easy Steps
-* Preferences and Plugins
+* [Requirements](https://github.com/genesis-writing/Kap/wiki/Quick-Start-Guide/#requirements)
+* [How to Complete a Recording in Six Easy Steps](https://github.com/genesis-writing/Kap/wiki/Quick-Start-Guide/#how-to-complete-a-recording-in-six-easy-steps)
+* [Preferences and Plugins](https://github.com/genesis-writing/Kap/wiki/Quick-Start-Guide/_edit#preferences-and-plugins)
 
 # Requirements
 
 Before you begin following this guide, ensure you have completed the following:
 
-1. Installed the application; please refer to the installation guide for the required steps.
-2. Allowed the Kap application to record your screen; please review the directions set out within the screen recording access guide.
+1. Installed the application; please refer to the [installation guide](https://github.com/genesis-writing/Kap/wiki/Installation-Guide) for the required steps.
+2. Allowed the Kap application to record your screen; please review the directions set out within the [screen recording access guide](https://github.com/genesis-writing/Kap/wiki/Screen-Recording-Access-Guide).
 
 | :heavy_exclamation_mark: Open Kap from your Applications folder. If you will use this application frequently, right-click on the icon in the dock, choose options, and then select the keep in dock option. |
 |-----------------------------------------|
@@ -48,7 +48,7 @@ Click on the stop recording icon in the menu bar to end the session.
 
 <img src="https://github.com/genesis-writing/Kap/blob/main/wiki_images/4-step4_stoppinga_recording.jpg" alt="Stop recording icon in the menu bar ends the session" width="700"/>
 
-Step 5
+## Step 5
 
 Once the recording has ended, an editor window will display.
 
@@ -60,7 +60,8 @@ Set size parameters, frames per second, file format, and export location. Click 
 
 <img src="https://github.com/genesis-writing/Kap/blob/main/wiki_images/defaulteditor_unlabelled.png" alt="Editor window displaying options to set size parameters, frames per second, file format, export location, convert to save" width="700"/>
 
-| :heavy_exclamation_mark: Kap offers the ability to modify its preferences and enable plugins to customize the app to each user’s needs. The keyboard shortcut for access to the app’s preferences is ⌘ ,. If you would like more information, check out the preferences and plugins guide. |
-|-----------------------------------------|
+# Preferences and Plugins
 
-[Back to Top](insert link)
+Kap offers the ability to modify its preferences and enable plugins to customize the app to each user’s needs. The keyboard shortcut for access to the app’s preferences is **⌘ ,**. If you would like more information, check out the [preferences and plugins guide](https://github.com/genesis-writing/Kap/wiki/Preferences-and-Plugins).
+
+[Back to Top](https://github.com/genesis-writing/Kap/wiki/Quick-Start-Guide#purpose)
