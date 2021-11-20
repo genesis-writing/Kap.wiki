@@ -8,7 +8,7 @@ This guide will help you quickly get up and running with the Kap app! For a deep
 
 * [Requirements](https://github.com/genesis-writing/Kap/wiki/Quick-Start-Guide/#requirements)
 * [How to Complete a Recording in Six Easy Steps](https://github.com/genesis-writing/Kap/wiki/Quick-Start-Guide/#how-to-complete-a-recording-in-six-easy-steps)
-* [Preferences and Plugins](https://github.com/genesis-writing/Kap/wiki/Quick-Start-Guide/_edit#preferences-and-plugins)
+* [Preferences and Plugins](https://github.com/genesis-writing/Kap/wiki/Quick-Start-Guide/#preferences-and-plugins)
 
 # Requirements
 
