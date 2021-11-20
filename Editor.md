@@ -74,3 +74,5 @@ This field allows recordings to be saved as exported files once you set all of t
 
 <img src="https://github.com/genesis-writing/Kap/blob/main/wiki_images/4-export_menu_labelled.jpg" alt="
 Export menu with four options for the save file" width="500"/>
+
+[Back to Top](https://github.com/genesis-writing/Kap/wiki/Editor#purpose)
