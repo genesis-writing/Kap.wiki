@@ -1,1 +1,0 @@
-This section contains two child pages to help users set up the Kap application on their system. The first child page includes installation guidelines, while the second consists of a guide to grant screen recording access to the app.
