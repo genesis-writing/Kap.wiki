@@ -12,16 +12,16 @@ The general section contains various settings that allow you to make modificatio
 1. **Show cursor**: this allows you to hide or display the mouse cursor within your recordings.
 2. **Highlight clicks**: this is dependent on the show cursor option to be turned on. It will highlight clicks made during a recording by surrounding the cursor with a circle (as seen below).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/genesis-writing/Kap/blob/04b428d4ed7e931792347708624153c0fb7be1e9/wiki_images/1-clickcursor_general_preferences.jpg" alt="Kap webpage home screen" width="100"/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/genesis-writing/Kap/blob/04b428d4ed7e931792347708624153c0fb7be1e9/wiki_images/1-clickcursor_general_preferences.jpg" alt="Cursor surrounded by circle" width="100"/>
 
 3. **Keyboard shortcuts**: you can set up keyboard shortcuts to help you get to Kap’s toolbar instantly. You can choose from a set of predetermined options or create one from scratch. The example below shows a shortcut created using a custom keyboard button sequence (e.g. ⌘ ⌥ X).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/genesis-writing/Kap/blob/04b428d4ed7e931792347708624153c0fb7be1e9/wiki_images/2-togglekap_general_preferences.png" alt="Kap webpage home screen" width="300"/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/genesis-writing/Kap/blob/04b428d4ed7e931792347708624153c0fb7be1e9/wiki_images/2-togglekap_general_preferences.png" alt="Three buttons used for a keyboard shortcut" width="300"/>
 
 4.** Loop exports**: you can infinitely loop export files when supported with this plugin.
 5. **Audio recording**: this allows you to record audio from an input device. Please note, enabling this may provide a prompt to grant Kap access to the microphone. Once you have completed this, you will then have the ability to select an input device such as your Mac’s microphone or a headset.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/genesis-writing/Kap/blob/04b428d4ed7e931792347708624153c0fb7be1e9/wiki_images/3-kap_audio_recording_access.png" alt="Kap webpage home screen" width="400"/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/genesis-writing/Kap/blob/04b428d4ed7e931792347708624153c0fb7be1e9/wiki_images/3-kap_audio_recording_access.png" alt="System requesting access to microphone for Kap app" width="400"/>
 
 6. **Capture frame rate**: you can change the FPS with this option, keep in mind increased FPS impacts performance and file size. Predetermined options are 30 FPS or 60 FPS.
 7. **Allow analytics**: sends anonymous usage stats to the developer to help improve Kap.
@@ -67,6 +67,6 @@ This section contains a list of available plugins which a user can enable with a
 
 Whenever a plugin is enabled, it will become listed within this section. You can use the pencil icon to configure each plugin or disable it with the toggle button.
 
-<img src="https://github.com/genesis-writing/Kap/blob/04b428d4ed7e931792347708624153c0fb7be1e9/wiki_images/4-installed_kap_plugins.png" alt="Kap webpage home screen" width="300"/>
+<img src="https://github.com/genesis-writing/Kap/blob/04b428d4ed7e931792347708624153c0fb7be1e9/wiki_images/4-installed_kap_plugins.png" alt="Pencil icon for editing with toggle button for disabling and enabling" width="300"/>
 
 [Back to Top](https://github.com/genesis-writing/Kap/wiki/Preferences-and-Plugins/#purpose)
