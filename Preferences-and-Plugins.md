@@ -1,9 +1,11 @@
 # Purpose
 
-This portion of the guide will highlight the available options within the preferences of the app. It will also show you how to enable plugins to enhance your user experience. The keyboard shortcut for quick access to either preferences or plugins is ⌘ ,.
-Preferences
+This portion of the guide will highlight the available options within the preferences of the app. It will also show you how to enable plugins to enhance your user experience. The keyboard shortcut for quick access to either preferences or plugins is **⌘ ,**.
+
 
 ***
+
+# Preferences
 
 ## General ⚙
 
@@ -14,7 +16,7 @@ The general section contains various settings that allow you to make modificatio
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/genesis-writing/Kap/blob/04b428d4ed7e931792347708624153c0fb7be1e9/wiki_images/1-clickcursor_general_preferences.jpg" alt="Cursor surrounded by circle" width="100"/>
 
-3. **Keyboard shortcuts**: you can set up keyboard shortcuts to help you get to Kap’s toolbar instantly. You can choose from a set of predetermined options or create one from scratch. The example below shows a shortcut created using a custom keyboard button sequence (e.g. ⌘ ⌥ X).
+3. **Keyboard shortcuts**: you can set up keyboard shortcuts to help you get to Kap’s toolbar instantly. You can choose from a set of predetermined options or create one from scratch. The example below shows a shortcut created using a custom keyboard button sequence (e.g. **⌘ ⌥ X**).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/genesis-writing/Kap/blob/04b428d4ed7e931792347708624153c0fb7be1e9/wiki_images/2-togglekap_general_preferences.png" alt="Three buttons used for a keyboard shortcut" width="300"/>
 
