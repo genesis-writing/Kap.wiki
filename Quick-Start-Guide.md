@@ -1,6 +1,6 @@
 # Purpose
 
-This guide will help you quickly get up and running with the Kap app! For a deeper dive, refer to the [comprehensive user guide](https://github.com/genesis-writing/Kap/wiki/_Sidebar/quick-start-guide).
+This guide will help you quickly get up and running with the Kap app! For a deeper dive, refer to the comprehensive user guide.
 
 ***
 
